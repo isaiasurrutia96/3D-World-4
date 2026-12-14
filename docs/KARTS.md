@@ -175,3 +175,14 @@ Owner notes recorded 27 November 2026.
 4. **GT recolor preference.** Keep each GT kart's existing body shape while varying the racing liveries across the lineup.
 5. **Personal Civic study (archive status unverified).** The owner requested an open-top GT kart with one center seat that closely matches the photos of their red four-door 2014 Civic Si, with a slight wheelbase stretch allowed for this study. [Roofed reference study](https://github.com/isaiasurrutia96/3D-World-4/blob/e8e6ad6cf0258e611236e45bc351591bcd2d971e/docs/karts/concepts/archive/gt/2014-civic-si-roofed-study.png)
 6. **Concept-sheet format.** The owner also accepts portrait layouts for kart concept sheets.
+
+## J. Concept pictures, multi-view lessons and the blockout method (24 November 2026)
+
+1. The 24 "coolest looking" concept karts (8 per class), their five-view
+   sheets, the plain stock F1 Kart in four views and its 3D blockout code are
+   in `docs/karts/concepts/`. Read its `README.md` before making new kart
+   pictures: it records why AI multi-view pictures drift (parts change side,
+   shape and count) and the fix (build the kart once in 3D at the approved
+   size, render every view from it, and let the image tool only restyle).
+2. Open: the F1 rear wing height (neck in section G, 780 mm in
+   `docs/KART-DESIGN.md`) and favourites from the concept sets.

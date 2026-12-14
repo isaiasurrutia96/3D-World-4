@@ -92,6 +92,11 @@ weapon parts, Codex builds how they work.
 
 ## F. Weapons (instead of banana-style items)
 
+**Status (owner, 24 November 2026): the hidden cannons are reserved for
+later.** They are not part of the first stock karts. W-01 and W-02 below
+record the idea and the planned spots for when the owner brings them back
+(`docs/LETSGO-MASTER-PLAN-NOTES.md`, E4).
+
 1. **W-01 Cannon** (new): shoots torpedoes and bouncing bullets. It hides
    inside its panel, pops out to shoot, then quickly hides again, like the
    Rolls-Royce hood ornament that sinks into the car. Spots: the centre of
